@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "find-skills": {
+      "commit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
+      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "video": {
+      "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "computedHash": "b57cfe02c3223e4cae063161021e9b9643bb9399c3989ee1228cbdfeb3a7d871",
+      "skillPath": "skills/video/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
