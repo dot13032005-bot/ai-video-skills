@@ -7,6 +7,13 @@
       "source": "vercel-labs/skills",
       "sourceType": "github"
     },
+    "lemo-opuscar": {
+      "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "computedHash": "5bacd1b5b158501bae3cd00d1492a9bd9437c45096c6a5d21235f3b767520835",
+      "skillPath": "plugin/skills/lemo-opuscar/SKILL.md",
+      "source": "lemomo-ai/lemo-opuscar",
+      "sourceType": "github"
+    },
     "video": {
       "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
       "computedHash": "b57cfe02c3223e4cae063161021e9b9643bb9399c3989ee1228cbdfeb3a7d871",
