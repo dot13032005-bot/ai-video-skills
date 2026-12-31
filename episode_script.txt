@@ -1,0 +1,243 @@
+# THE RUNAWAY GIANT BAMBOO - EPISODE 1 SCRIPT
+# Target Audience: Children 4-10 years old
+# Language: Simple, fun, energetic English
+# Total Duration: ~4 minutes 30 seconds (270 seconds)
+# Aspect Ratio: 16:9 (1920x1080), 24fps
+# Style: 2D characters in Blender 3D environment
+
+## STORY SUMMARY
+The episode begins on a sunny morning in a bamboo forest where Bao the panda discovers a mysterious glowing bamboo shoot that rolls away like a giant ball. Bao alerts friends Pip (red squirrel), Barney (orangutan), Momo (monkey), Leo (lion), and Capy (capybara). They chase the rolling bamboo through various obstacles - a stream, a grassy hill, and small rocks. Each character uses their unique abilities to try to stop it, but all end up in funny situations. Finally, the bamboo stops next to Capy who's relaxing, revealing it was just seeking water and good sun. They all celebrate and have a picnic under the giant bamboo.
+
+## DETAILED SCENE BREAKDOWN
+
+### SCENE 1: MORNING INTRODUCTION [0:00 - 0:15]
+**Duration:** 15 seconds (360 frames at 24fps)
+**Characters:** Bao only
+**Action:** Morning in the bamboo forest. Bao is waking up, stretches, yawns.
+**Camera:** Wide shot of the bamboo forest, sun rays filtering through trees.
+**Dialogue:**
+- Bao (voiceover): "Good morning, friends! It's a beautiful day in the bamboo forest!"
+- Bao adds: *yawns and stretches*
+
+### SCENE 2: DISCOVERY OF GLowing SHOOT [0:15 - 0:30]
+**Duration:** 15 seconds (360 frames at 24fps)
+**Characters:** Bao only
+**Action:** Bao sees the glowing bamboo shoot, looks amazed, eyes widen.
+**Camera:** Medium shot following Bao's perspective.
+**Dialogue:**
+- Bao: "Wait... what's that? A giant glowing bamboo shoot!"
+- Bao adds: *gasps and points*
+
+### SCENE 3: CHASE BEGINS [0:30 - 1:00]
+**Duration:** 30 seconds (720 frames at 24fps)
+**Characters:** Bao, Pip, Barney, Momo, Leo
+**Action:** The bamboo shoot starts rolling away. Bao screams and the group chases after it. Each character runs in their characteristic style.
+**Camera:** Tracking shot from behind the group, dynamic angles.
+**Dialogue:**
+- Bao: "Oh no! It's running away! After it!"
+- Group shout in unison: "After it!"
+
+### SCENE 4: CROSSING THE STREAM [1:00 - 1:30]
+**Duration:** 30 seconds (720 frames at 24fps)
+**Characters:** All six characters
+**Action:** The group reaches a babbling stream. They must cross it. Pip throws acorns as stepping stones. Momo leaps across agily. Barney swings on vines. Bao rolls up his sleeves and wades through. Leo leaps over. Capy floats on a leaf.
+**Camera:** Side view of stream crossing, action across the water.
+**Dialogue:**
+- Bao: "Look! The stream! We must cross it!"
+- Pip: "Acorns to mark the path! Look out for rocks!"
+- Momo: *monkey chatter* "Easy as climbing a tree!"
+- Barney: *whooping sound* "Swing time!"
+- Leo: *roar* "I'll lead the way!"
+- Capy: *yawns* "Careful, the water's cool!"
+
+### SCENE 5: CLIMBING THE HILL [1:30 - 2:00]
+**Duration:** 30 seconds (720 frames at 24fps)
+**Characters:** All six characters
+**Action:** After the stream, a grassy hill looms ahead. The bamboo is accelerating downhill. Momo scrambles up quickly. Barney strikes a heroic pose and charges forward. Leo lets out a powerful roar to intimidate the bamboo. Pip scrambles up with acorns in mouth. Bao stumbles but keeps going. Capy takes a slow, sure-footed path.
+**Camera:** Uphill angle, showing the group struggling but determined.
+**Dialogue:**
+- Barney: "This way! The hill is steep but we can make it!"
+- Leo: *growls* "Feel my power!"
+- Pip: "Almost... almost..."
+- Bao: "Pick up the pace!"
+- Momo: *laughs* "Whoo-wee! Fast!"
+- Capy: "Slow and steady wins the race!"
+
+### SCENE 6: NAVIGATING THE ROCKS [2:00 - 2:30]
+**Duration:** 30 seconds (720 frames at 24fps)
+**Characters:** All six characters
+**Action:** The path is now scattered with large and small rocks. The bamboo is gaining. Pip grabs acorns and nimbly leaps from rock to rock. Bao slips but recovers. Barney helps Capy across by boosting up. Momo swings across on a vine. Leo bounds over the biggest rocks. The group coordinates their movements.
+**Camera:** Dynamic rock-level angles, close-ups of feet/ hands.
+**Dialogue:**
+- Pip: "Acorns to mark the path! Look out for rocks!"
+- Barney: "Careful! A big one!"
+- Momo: *monkey chatter* "Nimble as always!"
+- Leo: *roar* "Make way!"
+- Bao: "Almost... got it!"
+- Capy: "Whoa, easy does it!"
+
+### SCENE 7: FINAL APPROACH [2:30 - 3:00]
+**Duration:** 30 seconds (720 frames at 24fps)
+**Characters:** All six characters, bamboo shoot center stage
+**Action:** The bamboo is rolling fast toward the group. They line up, preparing their final strategies. Leo prepares to roar. Barney gets ready to block. Momo coils to spring. Pip readies acorns. Bao leads the charge. Capy freezes in surprise.
+**Camera:** Front-on shot, group formation.
+**Dialogue:**
+- Bao: "It's getting closer! Everyone ready!"
+- Leo: *deep breath* "Here I go!"
+- Barney: "I'll hold the line!"
+- Momo: "Ready to spring!"
+- Pip: "Acorns away!"
+- Capy: *wide eyes* "Whoa..."
+
+### SCENE 8: BAMBOO STOPS BY CAPY [3:00 - 3:30]
+**Duration:** 30 seconds (720 frames at 24fps)
+**Characters:** Capy center stage, others reacting
+**Action:** The bamboo shoot unexpectedly slows and stops right next to Capy who's lying down relaxing. The group gathers around. Capy opens one eye, sees the bamboo, and sits up.
+**Camera:** Close-up on Capy and the bamboo.
+**Dialogue:**
+- Bao: "Whoa... it stopped right by Capy!"
+- Leo: *curious sound* "Hmm?"
+- Barney: "Well look at that!"
+- Pip: "Did it see us?"
+- Momo: *laughs* "Capy's taking a nap!"
+- Capy: "Oh... hello there."
+
+### SCENE 9: UNDERSTANDING THE REASON [3:30 - 3:45]
+**Duration:** 15 seconds (360 frames at 24fps)
+**Characters:** All six characters in a circle
+**Action:** The group discusses why the bamboo stopped. Leo explains it was looking for water and good sun. They all nod in understanding. The bamboo seems to "purr" or make a gentle sound.
+**Camera:** Wide shot of the group in a circle around the bamboo.
+**Dialogue:**
+- Leo: "It's looking for water and nice sun!"
+- Bao: "Aww, poor thing just wanted a good spot."
+- Barney: "How thoughtful!"
+- Pip: "Maybe we can help!"
+- Momo: "It chose a great spot!"
+- Capy: "It's peaceful here."
+
+### SCENE 10: PICNIC UNDER THE GIANT BAMBOO [3:45 - 4:00]
+**Duration:** 15 seconds (360 frames at 24fps)
+**Characters:** All six characters
+**Action:** The group decides to have a picnic under the giant bamboo. They sit in a circle, pull out snacks (bamboo shoots, fruits, nuts). They laugh and talk. The bamboo sways gently overhead. Sunlight filters through the leaves.
+**Camera:** Bird's-eye view of the picnic circle.
+**Dialogue:**
+- All (together): "What a day! Let's have a picnic under the giant bamboo!"
+- Bao: "Bamboo shoot soup for everyone?"
+- Pip: "And acorn cookies!"
+- Barney: "Fruit salad for Momo and Capy!"
+- Leo: "And plenty of water!"
+- Momo: "And fun stories!"
+- Capy: "Best day ever!"
+
+### SCENE 11: GOODBYE [4:00 - 4:15]
+**Duration:** 15 seconds (360 frames at 24fps)
+**Characters:** All six characters
+**Action:** The day is ending. Golden hour light. The group stands up, waves goodbye to the camera/viewer. The bamboo sways gently in the background. They walk off toward their homes in the forest.
+**Camera:** Follow-shot as the group walks away.
+**Dialogue:**
+- Bao: "Bye friends! Come back tomorrow!"
+- Pip: "Bye! Don't be a stranger!"
+- Barney: "Wave wave!"
+- Leo: *roar* "Goodbye!"
+- Momo: *wave* "See you soon!"
+- Capy: *yawn* "Night-night, bamboo."
+
+### SCENE 12: CREDITS ROLL [4:15 - 4:30]
+**Duration:** 15 seconds (360 frames at 24fps)
+**Characters:** None (static)
+**Action:** Credits roll over the final picnic scene. Music plays. Names of creators, voice actors, animators appear.
+**Camera:** Static on the picnic scene.
+**Dialogue:** None - music only
+
+## CHARACTER VOICE GUIDELINES
+
+**Bao (Panda):**
+- Voice: Soft, gentle, slightly clumsy
+- Traits: Endearing, loves food, occasional hiccups/sneezes
+- Sample tone: Warm and caring
+
+**Pip (Red Squirrel):**
+- Voice: High-energy, quick, mischievous
+- Traits: Fast, loves acorns, playful pranks
+- Sample tone: Excited and rapid
+
+**Barney (Orangutan):**
+- Voice: Confident, booming, slightly arrogant but good-hearted
+- Traits: Natural leader, likes to show off, chest-beating
+- Sample tone: Authoritative but friendly
+
+**Momo (Monkey):**
+- Voice: Playful, giggly, quick reactions
+- Traits: Mischievous, good at climbing, energetic
+- Sample tone: Bubbly and fun
+
+**Leo (Lion):**
+- Voice: Warm, authoritative, proud
+- Traits: Natural leader quality, gentle with friends
+- Sample tone: Regal but approachable
+
+**Capy (Capybara):**
+- Voice: Laid-back, calm, wise in unexpected ways
+- Traits: Relaxed, chill, surprises others with calmness
+- Sample tone: Relaxed and slow
+
+## RENDER SPECIFICATIONS
+
+- **Resolution:** 1920x1080 (16:9)
+- **Frame Rate:** 24fps
+- **Total Duration:** 270 seconds (4 min 30 sec)
+- **Output Format:** MP4 (H.264)
+- **Audio Format:** MP3 (edge-tts generated)
+- **Background:** 2D bamboo forest environment with depth layers
+- **Lighting:** Natural daylight, warm morning tones, golden hour for ending
+
+## FILE ORGANIZATION
+
+```
+D:\ai-3d-studio\
+├── output\
+│   ├── ep1_the_runaway_giant_bamboo.mp4 (final)
+│   ├── ep1_audio\
+│   │   ├── scene1_bao_intro.mp3
+│   │   ├── scene2_ao_discovery.mp3
+│   │   ├── scene3_chase_start.mp3
+│   │   ├── scene4_cross_stream.mp3
+│   │   ├── scene5_up_hill.mp3
+│   │   ├── scene6_rocks.mp3
+│   │   ├── scene7_near_end.mp3
+│   │   ├── scene8_stopped_by_cap.mp3
+│   │   ├── scene9_understanding.mp3
+│   │   ├── scene10_picnic.mp3
+│   │   ├── scene11_goodbye.mp3
+│   │   └── scene12_credits.mp3
+│   └── renders\
+│       ├── scene_01.mp4
+│       ├── scene_02.mp4
+│       ├── ... (12 scenes)
+│       └── concat_list.txt
+└── assets\
+    └── rigs\
+        ├── bao_rig.blend
+        ├── pip_rig.blend
+        ├── barney_rig.blend
+        ├── momo_rig.blend
+        ├── leo_rig.blend
+        └── capy_rig.blend
+```
+
+## BLENDER ANIMATION NOTES
+
+Each scene requires:
+1. **Pose Mode keyframes** for character facial expressions and body language
+2. **Movement trajectories** for chasing scenes (Scenes 3-8)
+3. **Camera automation** following the action
+4. **Lighting changes** to match mood (bright morning → golden hour)
+5. **Particle effects** for acorns, steam, etc.
+6. **Background parallax** for depth illusion
+
+## EDGE-TTS VOICE COMMANDS
+
+(See separate voice_generation.ps1 file for exact commands)
+
+Each line generates a ~1-3 second audio file for the corresponding scene.
+All voices: en-US-Journeyfmale (or appropriate character voice if available)

@@ -1,0 +1,1 @@
+{"text": " Look out! It's taking off!", "segments": [{"id": 0, "seek": 0, "start": 0.0, "end": 3.0, "text": " Look out! It's taking off!", "tokens": [50364, 2053, 484, 0, 467, 311, 1940, 766, 0, 50514], "temperature": 0.0, "avg_logprob": -0.4545014121315696, "compression_ratio": 0.7647058823529411, "no_speech_prob": 0.08753538876771927}], "language": "en"}
